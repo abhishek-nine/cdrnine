@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Order Details</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admin-main {
+            max-width: 1400px; /* Wider for order details */
+            margin: 40px auto;
+            padding: 20px;
+        }
+        .admin-main h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .admin-main h2 {
+            margin-top: 40px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+        .orders-table {
+            font-size: 0.9rem; /* Slightly smaller font for more content */
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        .orders-table th, .orders-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .orders-table th {
+            background-color: #f2f2f2;
+        }
+        .orders-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .order-items-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .order-items-list li {
+            margin-bottom: 5px;
+        }
+        .status-display {
+            font-weight: bold;
+        }
+        .status-pending { color: #f0ad4e; } /* Orange for pending */
+        .status-approved { color: #007bff; } /* Blue for approved */
+        .status-shipped { color: #0275d8; }
+        .status-delivered { color: #5cb85c; }
+        .status-cancelled { color: #dc3545; } /* Red for cancelled */
+
+        .order-status-select {
+            padding: 5px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            font-size: 0.85rem;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="shop.html" class="brand">Abhishek Mall - Admin</a>
+            <ul class="nav-links">
+                <li><a href="admin.html">User Details</a></li>
+                <li><a href="shop.html">Back to Shop</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="admin-main">
+        <h1>All Customer Orders</h1>
+        <div id="orders-container">
+            <!-- Orders will be dynamically inserted here by JavaScript -->
+        </div>
+    </main>
+    <script src="admin-orders-script.js"></script>
+</body>
+</html>

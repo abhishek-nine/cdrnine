@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Shopping Cart - Abhishek Mall</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-bar">
+        FREE SHIPPING ON ALL ORDERS
+    </div>
+    <header>
+        <nav>
+            <a href="shop.html" class="brand">Abhishek Mall</a>
+            <ul class="nav-links">
+                <li><a href="shop.html">Continue Shopping</a></li>
+                <li><a href="mailto:abhishekbecool@icloud.com">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="cart-page-main">
+        <h1>Your Shopping Cart</h1>
+        <div class="cart-layout">
+            <!-- Items will be dynamically inserted here -->
+            <div class="cart-items-container">
+                <!-- Example Item (for structure) -->
+                <!-- <div class="cart-item">
+                    <img src="https://source.unsplash.com/100x100/?kurta,man" alt="Product Image">
+                    <div class="item-details">
+                        <h3>Men's Ethnic Kurta</h3>
+                        <p class="price">$59.99</p>
+                    </div>
+                </div> -->
+            </div>
+
+            <!-- Cart Summary -->
+            <div class="cart-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal-amount">$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Discount</span>
+                    <span id="discount-amount">-$0.00</span>
+                </div>
+                <div class="coupon-section">
+                    <input type="text" id="coupon-code" placeholder="Enter coupon code (e.g., DIWALI10)">
+                    <button id="apply-coupon-btn">Apply</button>
+                </div>
+                <hr>
+                <div class="summary-row total-row">
+                    <span>Total Amount</span>
+                    <span id="total-amount">$0.00</span>
+                </div>
+                <button id="proceed-to-checkout-btn" class="checkout-btn button">Proceed to Checkout</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="cart-script.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessories - Abhishek Mall</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script>
+        // Protect this page: if user is not logged in, redirect to login page (persistent check)
+        if (localStorage.getItem('loggedIn') !== 'true') {
+            window.location.href = 'index.html'; // Corrected
+        }
+    </script>
+
+    <div class="top-bar">
+        FREE SHIPPING ON ALL ORDERS
+    </div>
+
+    <header>
+        <nav>
+            <a href="shop.html" class="brand">Abhishek Mall</a>
+            <ul class="nav-links">
+                <li><a href="men.html">Men</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="kids.html">Kids</a></li>
+                <li><a href="accessories.html">Accessories</a></li>
+            </ul>
+            <div class="header-actions">
+                <form id="search-form" class="search-form">
+                    <input type="search" id="search-input" placeholder="Search products...">
+                    <button type="submit"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/></svg></button>
+                </form>
+                <a href="profile.html" class="action-link">👤 Profile</a>
+                <a href="wishlist.html" class="action-link">♡ Wishlist</a>
+                <a href="cart.html" class="cart-link">
+                    <div class="cart-container">
+                        <span id="cart-icon">🛍️</span>
+                        <span id="cart-count">0</span>
+                    </div>
+                </a>
+                <button id="logout-btn">Logout</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="featured-products">
+            <h2>Accessories</h2>
+            <div class="product-grid">
+                <div class="product-card" data-name="Wedding Turban (Pagdi)" data-price="39.99" data-image="https://source.unsplash.com/400x500/?turban,wedding">
+                    <img src="https://source.unsplash.com/400x500/?turban,wedding" alt="Wedding Turban">
+                    <h3>Wedding Turban (Pagdi)</h3>
+                    <p class="price">$39.99</p>
+                    <div class="actions">
+                        <button class="add-to-wishlist-btn">♡</button>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Ethnic Jutti (Shoes)" data-price="45.00" data-image="https://source.unsplash.com/400x500/?jutti,shoes">
+                    <img src="https://source.unsplash.com/400x500/?jutti,shoes" alt="Ethnic Jutti">
+                    <h3>Ethnic Jutti (Shoes)</h3>
+                    <p class="price">$45.00</p>
+                    <div class="actions">
+                        <button class="add-to-wishlist-btn">♡</button>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card" data-name="Embroidered Clutch Bag" data-price="55.00" data-image="https://source.unsplash.com/400x500/?clutch,bag,ethnic">
+                    <img src="https://source.unsplash.com/400x500/?clutch,bag,ethnic" alt="Embroidered Clutch Bag">
+                    <h3>Embroidered Clutch Bag</h3>
+                    <p class="price">$55.00</p>
+                    <div class="actions">
+                        <button class="add-to-wishlist-btn">♡</button>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Add more accessories here -->
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>SHOP</h3>
+                <a href="men.html">Men</a>
+                <a href="women.html">Women</a>
+                <a href="kids.html">Kids</a>
+                <a href="accessories.html">Accessories</a>
+            </div>
+            <div class="footer-column">
+                <h3>CUSTOMER SERVICE</h3>
+                <a href="mailto:abhishekbecool@icloud.com">Contact Us</a>
+                <a href="track-order.html">Track Order</a>
+                <a href="#">Return Policy</a>
+                <a href="#">FAQ</a>
+            </div>
+            <div class="footer-column">
+                <h3>COMPANY</h3>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="admin.html">Admin</a>
+                <a href="#">Store Locator</a>
+            </div>
+            <div class="footer-column">
+                <h3>SUBSCRIBE</h3>
+                <p>Get the latest updates and offers.</p>
+                <input type="email" placeholder="Enter your email">
+                <button>Subscribe</button>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Abhishek Mall. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="shop-script.js"></script>
+</body>
+</html>

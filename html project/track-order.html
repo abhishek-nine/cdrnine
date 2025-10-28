@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Your Order - Abhishek Mall</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-bar">
+        FREE SHIPPING ON ALL ORDERS
+    </div>
+
+    <header>
+        <nav>
+            <a href="shop.html" class="brand">Abhishek Mall</a>
+            <ul class="nav-links">
+                <li><a href="men.html">Men</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="kids.html">Kids</a></li>
+                <li><a href="accessories.html">Accessories</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="track-order-main">
+        <h1>Track Your Order</h1>
+        <p>Enter your Order ID or Tracking ID below to see your order details and status.</p>
+        <form id="track-order-form" class="track-order-form">
+            <input type="text" id="tracking-id-input" placeholder="Enter Order ID or Tracking ID" required>
+            <button type="submit">Track</button>
+        </form>
+
+        <div id="order-details-container" class="order-details-container">
+            <!-- Order details will be displayed here -->
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>SHOP</h3>
+                <a href="men.html">Men</a>
+                <a href="women.html">Women</a>
+                <a href="kids.html">Kids</a>
+                <a href="accessories.html">Accessories</a>
+            </div>
+            <div class="footer-column">
+                <h3>CUSTOMER SERVICE</h3>
+                <a href="mailto:abhishekbecool@icloud.com">Contact Us</a>
+                <a href="track-order.html">Track Order</a>
+            </div>
+            <div class="footer-column">
+                <h3>COMPANY</h3>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="admin.html">Admin</a>
+            </div>
+            <div class="footer-column">
+                <h3>SUBSCRIBE</h3>
+                <p>Get the latest updates and offers.</p>
+                <input type="email" placeholder="Enter your email">
+                <button>Subscribe</button>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Abhishek Mall. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="track-order-script.js"></script>
+</body>
+</html>

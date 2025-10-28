@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmed - Abhishek Mall</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script>
+        // Protect this page
+        if (localStorage.getItem('loggedIn') !== 'true') {
+            window.location.href = 'login.html';
+        }
+    </script>
+
+    <div class="top-bar">
+        FREE SHIPPING ON ALL ORDERS
+    </div>
+
+    <header>
+        <nav>
+            <a href="shop.html" class="brand">Abhishek Mall</a>
+            <ul class="nav-links">
+                <li><a href="men.html">Men</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="kids.html">Kids</a></li>
+                <li><a href="accessories.html">Accessories</a></li>
+            </ul>
+            <div class="header-actions">
+                <a href="profile.html" class="action-link">👤 Profile</a>
+                <a href="wishlist.html" class="action-link">♡ Wishlist</a>
+                <a href="cart.html" class="cart-link">
+                    <div class="cart-container">
+                        <span id="cart-icon">🛍️</span>
+                        <span id="cart-count">0</span>
+                    </div>
+                </a>
+                <button id="logout-btn">Logout</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="order-confirmation-main">
+        <h1>🎉 Order Confirmed! 🎉</h1>
+        <p>Thank you for your purchase from Abhishek Mall.</p>
+        <p>Your order has been placed successfully. Your tracking ID is: <strong id="tracking-id-display"></strong></p>
+        <p>You can use this ID on the <a href="track-order.html">Track Order</a> page.</p>
+        <a href="shop.html" class="button">Continue Shopping</a>
+        <a href="profile.html" class="button secondary-button">View My Orders</a>
+    </main>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Abhishek Mall. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="shop-script.js"></script> <!-- For cart count and logout -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const trackingIdDisplay = document.getElementById('tracking-id-display');
+            const urlParams = new URLSearchParams(window.location.search);
+            const trackingId = urlParams.get('trackingId');
+            if (trackingIdDisplay && trackingId) {
+                trackingIdDisplay.textContent = trackingId;
+            }
+        });
+    </script>
+</body>
+</html>

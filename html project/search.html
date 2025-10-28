@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results - Abhishek Mall</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script>
+        // Protect this page
+        if (localStorage.getItem('loggedIn') !== 'true') {
+            window.location.href = 'index.html';
+        }
+    </script>
+
+    <div class="top-bar">
+        FREE SHIPPING ON ALL ORDERS
+    </div>
+
+    <header>
+        <nav>
+            <a href="shop.html" class="brand">Abhishek Mall</a>
+            <ul class="nav-links">
+                <li><a href="men.html">Men</a></li>
+                <li><a href="women.html">Women</a></li>
+                <li><a href="kids.html">Kids</a></li>
+                <li><a href="accessories.html">Accessories</a></li>
+            </ul>
+            <div class="header-actions">
+                <form id="search-form" class="search-form">
+                    <input type="search" id="search-input" placeholder="Search products...">
+                    <button type="submit"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/></svg></button>
+                </form>
+                <a href="profile.html" class="action-link">👤 Profile</a>
+                <a href="wishlist.html" class="action-link">♡ Wishlist</a>
+                <a href="cart.html" class="cart-link">
+                    <div class="cart-container">
+                        <span id="cart-icon">🛍️</span>
+                        <span id="cart-count">0</span>
+                    </div>
+                </a>
+                <button id="logout-btn">Logout</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="search-results-main">
+        <h1>Search Results</h1>
+        <p class="search-query">Showing results for: "<span id="search-query-term"></span>"</p>
+        <div class="product-grid" id="search-results-grid">
+            <!-- Search results will be dynamically inserted here -->
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>SHOP</h3>
+                <a href="men.html">Men</a>
+                <a href="women.html">Women</a>
+                <a href="kids.html">Kids</a>
+                <a href="accessories.html">Accessories</a>
+            </div>
+            <div class="footer-column">
+                <h3>CUSTOMER SERVICE</h3>
+                <a href="mailto:abhishekbecool@icloud.com">Contact Us</a>
+                <a href="#">Track Order</a>
+            </div>
+            <div class="footer-column">
+                <h3>COMPANY</h3>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="admin.html">Admin</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Abhishek Mall. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- These scripts provide data and functionality -->
+    <script src="products.js"></script>
+    <script src="search-script.js"></script>
+    
+    <!-- This script handles header actions like cart count, logout, and the search bar -->
+    <script src="shop-script.js"></script>
+</body>
+</html>
